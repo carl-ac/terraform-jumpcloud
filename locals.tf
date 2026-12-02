@@ -3,7 +3,6 @@ locals {
     "nexus_member" = [
       data.jumpcloud_user.dara.email
     ]
-    "immuna_member" = []
     "valhalla_member" = [
       data.jumpcloud_user.cindy.email,
       data.jumpcloud_user.bohao.email,
@@ -15,7 +14,6 @@ locals {
       data.jumpcloud_user.jacob.email,
       data.jumpcloud_user.ilan.email,
     ]
-    "trading_infra_member" = []
     "network_infra_member" = [
       data.jumpcloud_user.carl.email,
       data.jumpcloud_user.gianluca.email,
