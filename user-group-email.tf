@@ -140,17 +140,17 @@ resource "jumpcloud_user_group_association" "dl_1token" {
   object_id = "6398f958c4650500012cb630"
 }
 
-resource "jumpcloud_user_group" "dl_tmm_1" {
-  name = "DL_tmm_1"
+resource "jumpcloud_user_group" "dl_ttm_1" {
+  name = "DL_ttm_1"
   members = [
     data.jumpcloud_user.max.email,
     data.jumpcloud_user.powen.email,
   ]
 }
 
-resource "jumpcloud_user_group_association" "dl_tmm_1" {
+resource "jumpcloud_user_group_association" "dl_ttm_1" {
   type      = "g_suite"
-  group_id  = jumpcloud_user_group.dl_tmm_1.id
+  group_id  = jumpcloud_user_group.dl_ttm_1.id
   object_id = "6398f958c4650500012cb630"
 }
 
@@ -221,4 +221,14 @@ resource "jumpcloud_user_group_association" "dl_cobra8" {
   type      = "g_suite"
   group_id  = jumpcloud_user_group.dl_cobra8.id
   object_id = "6398f958c4650500012cb630"
+}
+
+moved {
+  from = jumpcloud_user_group.dl_tmm_1
+  to   = jumpcloud_user_group.dl_ttm_1
+}
+
+moved {
+  from = jumpcloud_user_group_association.dl_tmm_1
+  to   = jumpcloud_user_group_association.dl_ttm_1
 }
