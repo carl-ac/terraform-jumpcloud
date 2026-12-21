@@ -118,7 +118,6 @@ resource "jumpcloud_user_group" "gf_valhalla_prod_editor" {
   members = concat(local.user_emails["valhalla_member"], [
     data.jumpcloud_user.leticia.email,
     data.jumpcloud_user.max.email,
-    data.jumpcloud_user.nicholas.email,
   ])
 }
 

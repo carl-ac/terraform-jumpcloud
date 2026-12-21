@@ -86,10 +86,6 @@ data "jumpcloud_user" "leticia" {
   email = "leticia@anticapital.ai"
 }
 
-data "jumpcloud_user" "nicholas" {
-  email = "nicholas@anticapital.ai"
-}
-
 data "jumpcloud_user" "beatrice" {
   email = "beatrice@anticapital.ai"
 }

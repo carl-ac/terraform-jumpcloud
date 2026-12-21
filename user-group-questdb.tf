@@ -4,7 +4,7 @@
 // here also needs the alias changed in QuestDB.
 resource "jumpcloud_user_group" "qdb_tram_prod_admin" {
   name    = "QDB_tram_prod_admin"
-  members = [data.jumpcloud_user.jacob.email]
+  members = [data.jumpcloud_user.jacob.email, data.jumpcloud_user.max.email]
 }
 
 resource "jumpcloud_user_group_association" "qdb_tram_prod_admin" {
