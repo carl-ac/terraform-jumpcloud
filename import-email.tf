@@ -58,3 +58,43 @@ import {
   id = "6818f2e846da8f0001959fe9/6398f958c4650500012cb630/g_suite"
   to = jumpcloud_user_group_association.dl_cobra8
 }
+
+import {
+  id = "6b2972e031c0380001910d61"
+  to = jumpcloud_user_group.dl_ttm_2
+}
+
+import {
+  id = "6b2972e031c0380001910d61/6398f958c4650500012cb630/g_suite"
+  to = jumpcloud_user_group_association.dl_ttm_2
+}
+
+import {
+  id = "6b2973891a206c000114f617"
+  to = jumpcloud_user_group.dl_ttm_3
+}
+
+import {
+  id = "6b2973891a206c000114f617/6398f958c4650500012cb630/g_suite"
+  to = jumpcloud_user_group_association.dl_ttm_3
+}
+
+import {
+  id = "6b2973be7810b2000124dfd4"
+  to = jumpcloud_user_group.dl_ttm_4
+}
+
+import {
+  id = "6b2973be7810b2000124dfd4/6398f958c4650500012cb630/g_suite"
+  to = jumpcloud_user_group_association.dl_ttm_4
+}
+
+import {
+  id = "6b2973f3c4fce80001aafe21"
+  to = jumpcloud_user_group.dl_ttm_5
+}
+
+import {
+  id = "6b2973f3c4fce80001aafe21/6398f958c4650500012cb630/g_suite"
+  to = jumpcloud_user_group_association.dl_ttm_5
+}

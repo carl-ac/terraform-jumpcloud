@@ -145,12 +145,78 @@ resource "jumpcloud_user_group" "dl_ttm_1" {
   members = [
     data.jumpcloud_user.max.email,
     data.jumpcloud_user.powen.email,
+    data.jumpcloud_user.bob.email,
+    data.jumpcloud_user.bohao.email,
   ]
 }
 
 resource "jumpcloud_user_group_association" "dl_ttm_1" {
   type      = "g_suite"
   group_id  = jumpcloud_user_group.dl_ttm_1.id
+  object_id = "6398f958c4650500012cb630"
+}
+
+resource "jumpcloud_user_group" "dl_ttm_2" {
+  name = "DL_ttm_2"
+  members = [
+    data.jumpcloud_user.max.email,
+    data.jumpcloud_user.powen.email,
+    data.jumpcloud_user.bob.email,
+    data.jumpcloud_user.bohao.email,
+  ]
+}
+
+resource "jumpcloud_user_group_association" "dl_ttm_2" {
+  type      = "g_suite"
+  group_id  = jumpcloud_user_group.dl_ttm_2.id
+  object_id = "6398f958c4650500012cb630"
+}
+
+resource "jumpcloud_user_group" "dl_ttm_3" {
+  name = "DL_ttm_3"
+  members = [
+    data.jumpcloud_user.max.email,
+    data.jumpcloud_user.powen.email,
+    data.jumpcloud_user.bob.email,
+    data.jumpcloud_user.bohao.email,
+  ]
+}
+
+resource "jumpcloud_user_group_association" "dl_ttm_3" {
+  type      = "g_suite"
+  group_id  = jumpcloud_user_group.dl_ttm_3.id
+  object_id = "6398f958c4650500012cb630"
+}
+
+resource "jumpcloud_user_group" "dl_ttm_4" {
+  name = "DL_ttm_4"
+  members = [
+    data.jumpcloud_user.max.email,
+    data.jumpcloud_user.powen.email,
+    data.jumpcloud_user.bob.email,
+    data.jumpcloud_user.bohao.email,
+  ]
+}
+
+resource "jumpcloud_user_group_association" "dl_ttm_4" {
+  type      = "g_suite"
+  group_id  = jumpcloud_user_group.dl_ttm_4.id
+  object_id = "6398f958c4650500012cb630"
+}
+
+resource "jumpcloud_user_group" "dl_ttm_5" {
+  name = "DL_ttm_5"
+  members = [
+    data.jumpcloud_user.max.email,
+    data.jumpcloud_user.powen.email,
+    data.jumpcloud_user.bob.email,
+    data.jumpcloud_user.bohao.email,
+  ]
+}
+
+resource "jumpcloud_user_group_association" "dl_ttm_5" {
+  type      = "g_suite"
+  group_id  = jumpcloud_user_group.dl_ttm_5.id
   object_id = "6398f958c4650500012cb630"
 }
 
